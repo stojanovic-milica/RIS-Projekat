@@ -1,0 +1,117 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFE5E5;
+    color: #333;
+}
+
+.meni {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    background-color: #F47AA9;
+    overflow-x: hidden;
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.meni a {
+    padding: 10px 16px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #555;
+    display: block;
+    font-weight: bold;
+}
+
+.meni a:hover {
+    color: #c2185b;
+}
+
+.center {
+    margin-left: 200px;
+    padding: 40px;
+    max-width: 900px;
+}
+
+h1 {
+    color: #c2185b;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+h2 {
+    color: #c2185b;
+    border-bottom: 1px solid #ffcccc;
+    padding-bottom: 8px;
+    margin-top: 30px;
+    font-size: 1.5em;
+}
+
+.dugmad {
+    margin-top: 15px;
+}
+
+.dugmad a, .dugme1, .dugme2 {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-right: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.dugme1 {
+    background-color: #ff80ab;
+    color: white;
+}
+
+.dugme2 {
+    background-color: #f48fb1;
+    color: white;
+}
+
+.dugme1:hover, .dugme2:hover {
+    background-color: #c2185b;
+}
+
+.paragraf {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-left: 3px solid #ffcccc;
+    background-color: #fafafa;
+    color: #555;
+    text-align: justify;
+}
+
+.paragraf strong {
+    color: #c2185b;
+}
+
+.link-cenovnik {
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+th {
+    background-color: #F47AA9;
+}
+
+.form-error {
+            color: #dc3545;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-top: 5px;
+            display: block;
+        }
